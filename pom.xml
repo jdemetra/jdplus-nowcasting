@@ -67,7 +67,7 @@
         <jd2.version>2.2.6</jd2.version>
         <jdplus-main.version>3.10.0</jdplus-main.version>
         <protobuf.version>3.21.12</protobuf.version>
-        <heylogs.version>0.19.1</heylogs.version>
+        <heylogs.version>0.20.0</heylogs.version>
     </properties>
 
     <dependencies>
